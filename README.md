@@ -41,7 +41,7 @@ Enter shell commands at the prompt. Use `exit` to leave the shell.
 ```bash
 make       # build minishell
 make clean # remove object files
-make fclean# remove object files and executable
+make fclean  # remove object files and executable
 make re    # clean and rebuild
 ```
 
